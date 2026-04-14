@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f8fb;
+    color: #222;
+  }
+  
+  .container {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+  }
+  
+  nav a {
+    margin-left: 16px;
+    text-decoration: none;
+    color: #0b57d0;
+    font-weight: 600;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  }
+  
+  .filter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  
+  input,
+  select,
+  button {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccd3dd;
+    font-size: 14px;
+  }
+  
+  button {
+    cursor: pointer;
+    background: #0b57d0;
+    color: white;
+    border: none;
+    font-weight: 600;
+  }
+  
+  button.secondary {
+    background: #e7edf6;
+    color: #233243;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+  
+  .stat-card p {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 10px 0 0;
+  }
+  
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  .ranking-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .ranking-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eef2f7;
+  }
+  
+  .table-wrap {
+    overflow-x: auto;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th,
+  td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #eef2f7;
+  }
+  
+  .pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  
+  .chart-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  
+  canvas {
+    width: 100% !important;
+    max-height: 360px;
+  }
+  
+  @media (max-width: 900px) {
+    .two-col,
+    .chart-grid {
+      grid-template-columns: 1fr;
+    }
+  }

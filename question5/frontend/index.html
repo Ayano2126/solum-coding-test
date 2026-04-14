@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMS Dialysis Mortality - Summary</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>CMS Dialysis Mortality Dashboard</h1>
+    <nav>
+      <a href="/">Summary</a>
+      <a href="/analysis-page">Analysis</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="filters card">
+      <h2>Filters</h2>
+      <div class="filter-grid">
+        <div>
+          <label for="year">Year</label>
+          <select id="year">
+            <option value="">All</option>
+          </select>
+        </div>
+        <div>
+          <label for="month">Month</label>
+          <select id="month">
+            <option value="">All</option>
+          </select>
+        </div>
+        <div>
+          <label for="state">State</label>
+          <select id="state">
+            <option value="">All</option>
+          </select>
+        </div>
+        <div>
+          <label for="zip">ZIP Code</label>
+          <input id="zip" type="text" placeholder="Enter ZIP prefix" />
+        </div>
+        <div>
+          <label for="facility">Facility Name</label>
+          <input id="facility" type="text" placeholder="Search facility" />
+        </div>
+      </div>
+      <div class="actions">
+        <button id="applyFilters">Apply Filters</button>
+        <button id="resetFilters" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="summary-grid">
+      <div class="card stat-card">
+        <h3>Total Facilities</h3>
+        <p id="totalFacilities">-</p>
+      </div>
+      <div class="card stat-card">
+        <h3>Average Mortality</h3>
+        <p id="avgMortality">-</p>
+      </div>
+      <div class="card stat-card">
+        <h3>Min Mortality</h3>
+        <p id="minMortality">-</p>
+      </div>
+      <div class="card stat-card">
+        <h3>Max Mortality</h3>
+        <p id="maxMortality">-</p>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <h2>Top 10 Highest Mortality</h2>
+        <ul id="topHighest" class="ranking-list"></ul>
+      </div>
+      <div class="card">
+        <h2>Top 10 Lowest Mortality</h2>
+        <ul id="topLowest" class="ranking-list"></ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Facility Table</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Facility</th>
+              <th>State</th>
+              <th>ZIP</th>
+              <th>Year</th>
+              <th>Month</th>
+              <th>Mortality Rate</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <button id="prevPage" class="secondary">Previous</button>
+        <span id="pageInfo">Page 1</span>
+        <button id="nextPage">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
